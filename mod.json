@@ -1,0 +1,30 @@
+{
+  "geode": "5.8.2",
+  "gd": {
+    "win": "2.2081",
+    "android": "2.2081"
+  },
+  "id": "mirroxnedekor.smart_save",
+  "name": "Smart Save",
+  "version": "v1.0.0",
+  "developer": "mirroxnedekor",
+  "description": "Smart progress saving & automatic backup system to prevent progress loss on crash or exit.",
+  "repository": "",
+  "links": {
+    "community": "https://donationalerts.com/r/mirroxnedekor"
+  },
+  "settings": {
+    "auto-save-on-complete": {
+      "name": "Save on Level Complete",
+      "description": "Automatically saves progress and creates a backup right after beating a level.",
+      "type": "bool",
+      "default": true
+    },
+    "show-notifications": {
+      "name": "Show Notifications",
+      "description": "Show notification in the corner when progress is saved.",
+      "type": "bool",
+      "default": true
+    }
+  }
+}
